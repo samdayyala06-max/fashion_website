@@ -7,7 +7,7 @@ a {
 /* Sidebar */
 .sidebar {
     background-color: white;
-    padding: 25px;
+    padding: 25px 20px;
     border-radius: 12px;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
     position: sticky;
@@ -16,22 +16,26 @@ a {
 
 .sidebar h2 {
     color: #111;
+    font-size: 22px;
     margin-bottom: 20px;
     border-bottom: 2px solid gold;
-    padding-bottom: 10px;
+    padding-bottom: 12px;
 }
 
 .sidebar > a {
-    display: block;
-    padding: 10px;
+    color: #222;
+    padding: 12px 10px;
     margin-bottom: 5px;
-    border-radius: 5px;
-    transition: 0.3s;
+    border-radius: 7px;
+    transition-duration: 0.3s;
+    font-size: 15px;
+
 }
 
 .sidebar > a:hover {
     background-color: #111;
     color: gold;
+    transform: translateX(4px);
 }
 
 .sidebar details {
@@ -41,26 +45,41 @@ a {
 .sidebar summary {
     cursor: pointer;
     font-weight: bold;
-    padding: 10px;
+    font-size: 15px;
+    padding: 12px;
     background-color: #f3f3f3;
-    border-radius: 6px;
+    border-radius: 8px;
+    transition-duration: 0.3s;
 }
 
 .sidebar summary:hover {
-    background-color: gold;
+    background-color: #111;
+    color: gold;
 }
 
 .sidebar ul {
     list-style: none;
-    padding-left: 20px;
+    padding-left: 12px;
     margin-top: 8px;
 }
 
 .sidebar li {
     padding: 6px 0;
 }
+.sidebar li a{
+    display: block;
+    text-decoration: none;
+    color: #555;
+    padding: 8px 12px;
+    margin: 2px 0;
+    border-radius: 6px;
+    font-size: 14px;
+    transition-duration: 0.3s;
+}
 
 .sidebar li a:hover {
+    background-color: #111;
+    padding-left: 18px;
     color: #b8860b;
 }
 
@@ -70,7 +89,7 @@ a {
 }
 
 .mens_section {
-    text-align: center;
+    text-align: center;url(https://learning.ccbp.in/frontend-code-playground/new#shirts)
 }
 
 .sec-images {
