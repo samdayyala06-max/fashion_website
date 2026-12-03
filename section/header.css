@@ -1,0 +1,78 @@
+css :
+.header{
+    background-color:gold;
+    height: 90px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 30px;
+    box-sizing:border-box;
+    gap: 25px;
+}
+.logo {
+    height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    position: relative;
+    padding: 0 20px;
+}
+
+.logoheader {
+    font-size: 30px;
+    font-family: "Great Vibes", cursive;
+    font-size:48px;
+    font-weight: bold;
+    font-style: italic;
+    text-decoration: none;
+    /* background-color: #fae9d7; */
+    color: #000000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-left: 5px;
+    width: 160px;
+    height: 35px;
+    /* border-color: #fae9d7;
+    border-radius: 10px;
+    border-color:pink; */
+}
+
+.searchbox {
+    position: absolute;
+    left: 250px;
+    width: 800px;
+    height: 35px;
+    border-radius: 15px;
+    text-align: right;
+    overflow: hidden;
+}
+
+.logoimg {
+    width: 20px;
+    height: 20px;
+    margin-right: auto;
+    left:100px;
+}
+
+.logoimg1{
+    position: relative;
+    width: 20px;
+    height: 20px;
+    margin-right: auto;
+    left: 915px;
+}
+
+.logoimg2{
+    position: relative;
+    width: 20px;
+    height: 20px;
+    margin-right: auto;
+    left: 950px;
+}
+.searchbox{
+    text-align: center;
+}
+
+
