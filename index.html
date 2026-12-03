@@ -1,40 +1,64 @@
 <!DOCTYPE html>
 <html>
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Storefront</title>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
     <!-- Link your external CSS file here -->
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="Style.css">
 </head>
 
 <body>
-    #divya part
-    
+    <!-- #divya part -->
+    <header class="header">
+
+        <div class="logo">
+            <h1 class="logoheader">Vayora</h1>
+        </div>
+
+        <input type="search" placeholder="Search..." class="searchbox">
+
+        <div class="logoicons">
+
+            <img src="https://res.cloudinary.com/gyncdonk/image/upload/f_auto,q_auto/shopping-cart" alt="Shopping Cart" class="logoimg1">
+
+            <img src="https://res.cloudinary.com/ijbx8ino/image/upload/f_auto,q_auto/user" alt="User" class="logoimg2">
+
+        </div>
+
+    </header>
 
 
+    <div class="category-menu">
 
+        <a href="#mens" class="category-item">
+            <img src="https://images.asos-media.com/products/only-sons-slim-fit-button-down-oxford-shirt-in-white/204957623-1-white?$n_1280w$&wid=1125&fit=constrain" alt="Men">
+            <span>Men</span>
+        </a>
 
+        <a href="#women" class="category-item">
+            <img src="https://us.anitadongre.com/dw/image/v2/BGCX_PRD/on/demandware.static/-/Sites-masterCatalog_AD_India/default/dw372d074e/images/hires/F25/Women/F25T21_Black_11.jpg?sw=1400&sh=2100&sm=fit&strip=false" alt="Women">
+            <span>Women</span>
+        </a>
 
+        <a href="#kids" class="category-item">
+            <img src="https://image.hm.com/assets/hm/1f/60/1f60f9ca028d7330028ec6dc05a3812dbdbe7129.jpg?imwidth=564" alt="Kids">
+            <span>Kids</span>
+        </a>
 
+        <a href="#accessories" class="category-item">
+            <img src="https://cdn-images.farfetch-contents.com/31/96/32/09/31963209_67746569_1000.jpg?ov=lightgrey" alt="Accessories">
+            <span>Accessories</span>
+        </a>
 
-
-
-
-
-
-
-
-
-
-
-    
-
-    #body-samuel,pavan kumar
+    </div>
+    <!-- #body-samuel,pavan kumar -->
     <div class="content-wrapper">
         <aside class="sidebar">
             <h2>Home</h2>
-            
+
             <details>
                 <summary>Mens</summary>
                 <ul>
@@ -57,10 +81,10 @@
             <details>
                 <summary>Kids</summary>
                 <ul>
-                    
+
                     <li><a href="#boys">Boys</a></li>
                     <li><a href="#girls">Girls</a></li>
-                   
+
                 </ul>
 
             </details>
@@ -74,63 +98,245 @@
                 </ul>
             </details>
 
+            <h3 class="filter-heading">
+                Filters
+            </h3>
+            <div class="filter">
+                <p>Price</p>
+                <div>
+                    <label>
+                        <input type="checkbox">
+                        Under ₹999
+                    </label>
+                </div>
+                <div>
+                    <label>
+                        <input type="checkbox">
+                        ₹999 - ₹1999
+                    </label>
+                </div>
+                <div>
+                    <label>
+                        <input type="checkbox">
+                        ₹1999 - ₹2999
+                    </label>
+                </div>
+
+                <div>
+                    <label>
+                        <input type="checkbox">
+                        Above ₹2999
+                    </label>
+                </div>
+            </div>
+            <div class="filter">
+                <p>Size</p>
+                <div>
+                    <label>
+                        <input type="checkbox">
+                        Small
+                    </label>
+                </div>
+                <div>
+                    <label>
+                        <input type="checkbox">
+                        Medium
+                    </label>
+                </div>
+                <div>
+                    <label>
+                        <input type="checkbox">
+                        Large
+                    </label>
+                </div>
+                <div>
+                    <label>
+                        <input type="checkbox">
+                        XL
+                    </label>
+                </div>
+
+
+            </div>
+
         </aside>
         <main class="content">
             <div class="main_back_photo">
 
             </div>
             <div>
-                <section class="mens_section">
+                <section class="mens_section" id="mens">
                     <h2>Mens</h2>
-                    <h3 id ="tshirts">Tshirts</h3>
+                    <h3 id="tshirts">Tshirts</h3>
                     <article class="article">
                         <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                            <button>Add to cart</button>
+                            <div class="product-image">
+                                <img src="https://bluorng.com/cdn/shop/files/62_863d4cd6-813c-45b7-b8b5-ea461d9cf5a4.jpg?v=1793346085&width=1646" alt="womens1">
+                                <span class="discount">53% OFF</span>
+                            </div>
+                            <div class="product-info">
+                                <div class="product-title">
+                                    <h3>Tshirt</h3>
+                                    <span class="rating">4.3</span>
+                                </div>
+                                <div class="price">
+                                    <span class="old-price">Rs.1599</span>
+                                    <span class="new-price">Rs.899</span>
+                                </div>
+                                <div class="extra-info">
+                                    <p>Available Sizes</p>
+                                    <div class="sizes">
+                                        <span>S</span>
+                                        <span>M</span>
+                                        <span>L</span>
+                                    </div>
+                                    <div class="buttons">
+                                        <button>Add to cart</button>
+                                        <button>Buy Now</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="content-box">
+                            <div class="product-image">
+                                <img src="https://bluorng.com/cdn/shop/files/wedcxwes.jpg?v=1776241387&width=823" alt="womens1">
+                                <span class="discount">53% OFF</span>
+                            </div>
+                            <div class="product-info">
+                                <div class="product-title">
+                                    <h3>Tshirt</h3>
+                                    <span class="rating">4.3</span>
+                                </div>
+                                <div class="price">
+                                    <span class="old-price">Rs.1599</span>
+                                    <span class="new-price">Rs.899</span>
+                                </div>
+                                <div class="extra-info">
+                                    <p>Available Sizes</p>
+                                    <div class="sizes">
+                                        <span>S</span>
+                                        <span>M</span>
+                                        <span>L</span>
+                                    </div>
+                                    <div class="buttons">
+                                        <button>Add to cart</button>
+                                        <button>Buy Now</button>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
                         <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                            <button>Add to cart</button>
+                            <div class="product-image">
+                                <img src="https://static.zara.net/assets/public/802c/fa78/1ec542ba8500/9da50ed7b788/05584333749-p/05584333749-p.jpg?ts=1792135911601&w=1500" alt="womens1">
+                                <span class="discount">53% OFF</span>
+                            </div>
+                            <div class="product-info">
+                                <div class="product-title">
+                                    <h3>Tshirt</h3>
+                                    <span class="rating">4.3</span>
+                                </div>
+                                <div class="price">
+                                    <span class="old-price">Rs.1599</span>
+                                    <span class="new-price">Rs.899</span>
+                                </div>
+                                <div class="extra-info">
+                                    <p>Available Sizes</p>
+                                    <div class="sizes">
+                                        <span>S</span>
+                                        <span>M</span>
+                                        <span>L</span>
+                                    </div>
+                                    <div class="buttons">
+                                        <button>Add to cart</button>
+                                        <button>Buy Now</button>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
                         <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                            <button>Add to cart</button>
+                            <div class="product-image">
+                                <img src="https://static.zara.net/assets/public/73bb/fd01/da7342978907/7ce1981dcecf/00761414251-p/00761414251-p.jpg?ts=1785853850898&w=1500" alt="womens1">
+                                <span class="discount">53% OFF</span>
+                            </div>
+                            <div class="product-info">
+                                <div class="product-title">
+                                    <h3>Tshirt</h3>
+                                    <span class="rating">4.3</span>
+                                </div>
+                                <div class="price">
+                                    <span class="old-price">Rs.1599</span>
+                                    <span class="new-price">Rs.899</span>
+                                </div>
+                                <div class="extra-info">
+                                    <p>Available Sizes</p>
+                                    <div class="sizes">
+                                        <span>S</span>
+                                        <span>M</span>
+                                        <span>L</span>
+                                    </div>
+                                    <div class="buttons">
+                                        <button>Add to cart</button>
+                                        <button>Buy Now</button>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
                         <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                             <button>Add to cart</button>
+                            <div class="product-image">
+                                <img src="https://static.zara.net/assets/public/658e/a207/de984331b8da/01f943f2b69e/04442420091-p/04442420091-p.jpg?ts=1786431470258&w=1500" alt="womens1">
+                                <span class="discount">53% OFF</span>
+                            </div>
+                            <div class="product-info">
+                                <div class="product-title">
+                                    <h3>Tshirt</h3>
+                                    <span class="rating">4.3</span>
+                                </div>
+                                <div class="price">
+                                    <span class="old-price">Rs.1599</span>
+                                    <span class="new-price">Rs.899</span>
+                                </div>
+                                <div class="extra-info">
+                                    <p>Available Sizes</p>
+                                    <div class="sizes">
+                                        <span>S</span>
+                                        <span>M</span>
+                                        <span>L</span>
+                                    </div>
+                                    <div class="buttons">
+                                        <button>Add to cart</button>
+                                        <button>Buy Now</button>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
                         <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                             <button>Add to cart</button>
-                        </div>
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                             <button>Add to cart</button>
+                            <div class="product-image">
+                                <img src="https://static.zara.net/assets/public/6b56/0867/723b4a08ac01/475295af45e4/06224304251-p/06224304251-p.jpg?ts=1785762742078&w=1500" alt="womens1">
+                                <span class="discount">53% OFF</span>
+                            </div>
+                            <div class="product-info">
+                                <div class="product-title">
+                                    <h3>Tshirt</h3>
+                                    <span class="rating">4.3</span>
+                                </div>
+                                <div class="price">
+                                    <span class="old-price">Rs.1599</span>
+                                    <span class="new-price">Rs.899</span>
+                                </div>
+                                <div class="extra-info">
+                                    <p>Available Sizes</p>
+                                    <div class="sizes">
+                                        <span>S</span>
+                                        <span>M</span>
+                                        <span>L</span>
+                                    </div>
+                                    <div class="buttons">
+                                        <button>Add to cart</button>
+                                        <button>Buy Now</button>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
 
                     </article>
@@ -138,648 +344,1525 @@
                     <h3 id="shirts">Shirts</h3>
                     <article class="article">
                         <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                             <button>Add to cart</button>
+                            <div class="product-image">
+                                <img src="https://images.asos-media.com/products/only-sons-slim-fit-button-down-oxford-shirt-in-white/204957623-1-white?$n_1280w$&wid=1125&fit=constrain" alt="womens1">
+                                <span class="discount">53% OFF</span>
+                            </div>
+                            <div class="product-info">
+                                <div class="product-title">
+                                    <h3>Shirt</h3>
+                                    <span class="rating">4.3</span>
+                                </div>
+                                <div class="price">
+                                    <span class="old-price">Rs.1599</span>
+                                    <span class="new-price">Rs.899</span>
+                                </div>
+                                <div class="extra-info">
+                                    <p>Available Sizes</p>
+                                    <div class="sizes">
+                                        <span>S</span>
+                                        <span>M</span>
+                                        <span>L</span>
+                                    </div>
+                                    <div class="buttons">
+                                        <button>Add to cart</button>
+                                        <button>Buy Now</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="content-box">
+                            <div class="product-image">
+                                <img src="https://images.asos-media.com/products/tommy-jeans-flannel-shirt-in-khaki/211093308-4?$n_1920w$&wid=1926&fit=constrain" alt="womens1">
+                                <span class="discount">53% OFF</span>
+                            </div>
+                            <div class="product-info">
+                                <div class="product-title">
+                                    <h3>Shirt</h3>
+                                    <span class="rating">4.3</span>
+                                </div>
+                                <div class="price">
+                                    <span class="old-price">Rs.1599</span>
+                                    <span class="new-price">Rs.899</span>
+                                </div>
+                                <div class="extra-info">
+                                    <p>Available Sizes</p>
+                                    <div class="sizes">
+                                        <span>S</span>
+                                        <span>M</span>
+                                        <span>L</span>
+                                    </div>
+                                    <div class="buttons">
+                                        <button>Add to cart</button>
+                                        <button>Buy Now</button>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
                         <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                             <button>Add to cart</button>
+                            <div class="product-image">
+                                <img src="https://static.zara.net/assets/public/fbc6/b9a7/4f184e749d1e/6c5dff6131c7/04408147437-p/04408147437-p.jpg?ts=1785328900107&w=1500" alt="womens1">
+                                <span class="discount">53% OFF</span>
+                            </div>
+                            <div class="product-info">
+                                <div class="product-title">
+                                    <h3>Shirt</h3>
+                                    <span class="rating">4.3</span>
+                                </div>
+                                <div class="price">
+                                    <span class="old-price">Rs.1599</span>
+                                    <span class="new-price">Rs.899</span>
+                                </div>
+                                <div class="extra-info">
+                                    <p>Available Sizes</p>
+                                    <div class="sizes">
+                                        <span>S</span>
+                                        <span>M</span>
+                                        <span>L</span>
+                                    </div>
+                                    <div class="buttons">
+                                        <button>Add to cart</button>
+                                        <button>Buy Now</button>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
                         <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                             <button>Add to cart</button>
+                            <div class="product-image">
+                                <img src="https://static.zara.net/assets/public/8068/8adb/e0b844f4a737/bd6a743edc02/01063411300-p/01063411300-p.jpg?ts=1785854056991&w=1500" alt="womens1">
+                                <span class="discount">53% OFF</span>
+                            </div>
+                            <div class="product-info">
+                                <div class="product-title">
+                                    <h3>Shirt</h3>
+                                    <span class="rating">4.3</span>
+                                </div>
+                                <div class="price">
+                                    <span class="old-price">Rs.1599</span>
+                                    <span class="new-price">Rs.899</span>
+                                </div>
+                                <div class="extra-info">
+                                    <p>Available Sizes</p>
+                                    <div class="sizes">
+                                        <span>S</span>
+                                        <span>M</span>
+                                        <span>L</span>
+                                    </div>
+                                    <div class="buttons">
+                                        <button>Add to cart</button>
+                                        <button>Buy Now</button>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
                         <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                             <button>Add to cart</button>
+                            <div class="product-image">
+                                <img src="https://static.zara.net/assets/public/82a0/0d27/307540a88c86/c81879eb8c69/05445147716-p/05445147716-p.jpg?ts=1789721801373&w=1500" alt="womens1">
+                                <span class="discount">53% OFF</span>
+                            </div>
+                            <div class="product-info">
+                                <div class="product-title">
+                                    <h3>Shirt</h3>
+                                    <span class="rating">4.3</span>
+                                </div>
+                                <div class="price">
+                                    <span class="old-price">Rs.1599</span>
+                                    <span class="new-price">Rs.899</span>
+                                </div>
+                                <div class="extra-info">
+                                    <p>Available Sizes</p>
+                                    <div class="sizes">
+                                        <span>S</span>
+                                        <span>M</span>
+                                        <span>L</span>
+                                    </div>
+                                    <div class="buttons">
+                                        <button>Add to cart</button>
+                                        <button>Buy Now</button>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
                         <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                             <button>Add to cart</button>
+                            <div class="product-image">
+                                <img src="https://static.zara.net/assets/public/73bb/ebfe/e3304266a0ff/bc3e60f25679/03715810700-p/03715810700-p.jpg?ts=1788435892145&w=1500" alt="womens1">
+                                <span class="discount">53% OFF</span>
+                            </div>
+                            <div class="product-info">
+                                <div class="product-title">
+                                    <h3>Shirt</h3>
+                                    <span class="rating">4.3</span>
+                                </div>
+                                <div class="price">
+                                    <span class="old-price">Rs.1599</span>
+                                    <span class="new-price">Rs.899</span>
+                                </div>
+                                <div class="extra-info">
+                                    <p>Available Sizes</p>
+                                    <div class="sizes">
+                                        <span>S</span>
+                                        <span>M</span>
+                                        <span>L</span>
+                                    </div>
+                                    <div class="buttons">
+                                        <button>Add to cart</button>
+                                        <button>Buy Now</button>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
-                        <div class="content-box">
-                            <img src="">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                             <button>Add to cart</button>
-                        </div>
+
                     </article>
                     <h3 id="pants">Pants</h3>
                     <article class="article">
                         <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                            <button>Add to cart</button>
+                            <div class="product-image">
+                                <img src="https://images.asos-media.com/products/adidas-originals-firebird-track-pants-in-khaki-monogram/210249897-1-khaki?$n_1920w$&wid=1926&fit=constrain" alt="womens1">
+                                <span class="discount">53% OFF</span>
+                            </div>
+                            <div class="product-info">
+                                <div class="product-title">
+                                    <h3>Pants</h3>
+                                    <span class="rating">4.3</span>
+                                </div>
+                                <div class="price">
+                                    <span class="old-price">Rs.1599</span>
+                                    <span class="new-price">Rs.899</span>
+                                </div>
+                                <div class="extra-info">
+                                    <p>Available Sizes</p>
+                                    <div class="sizes">
+                                        <span>S</span>
+                                        <span>M</span>
+                                        <span>L</span>
+                                    </div>
+                                    <div class="buttons">
+                                        <button>Add to cart</button>
+                                        <button>Buy Now</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="content-box">
+                            <div class="product-image">
+                                <img src="https://images.asos-media.com/products/jack-jones-alex-baggy-cord-trousers-in-off-white/210904691-1-antiquewhite?$n_1920w$&wid=1926&fit=constrain" alt="womens1">
+                                <span class="discount">53% OFF</span>
+                            </div>
+                            <div class="product-info">
+                                <div class="product-title">
+                                    <h3>Pants</h3>
+                                    <span class="rating">4.3</span>
+                                </div>
+                                <div class="price">
+                                    <span class="old-price">Rs.1599</span>
+                                    <span class="new-price">Rs.899</span>
+                                </div>
+                                <div class="extra-info">
+                                    <p>Available Sizes</p>
+                                    <div class="sizes">
+                                        <span>S</span>
+                                        <span>M</span>
+                                        <span>L</span>
+                                    </div>
+                                    <div class="buttons">
+                                        <button>Add to cart</button>
+                                        <button>Buy Now</button>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
                         <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                            <button>Add to cart</button>
+                            <div class="product-image">
+                                <img src="https://images.asos-media.com/products/topman-wide-leg-belted-pinstripe-trouser-with-pleats-in-grey/211244961-1-charcoal?$n_1280w$&wid=1125&fit=constrain" alt="womens1">
+                                <span class="discount">53% OFF</span>
+                            </div>
+                            <div class="product-info">
+                                <div class="product-title">
+                                    <h3>Pants</h3>
+                                    <span class="rating">4.3</span>
+                                </div>
+                                <div class="price">
+                                    <span class="old-price">Rs.1599</span>
+                                    <span class="new-price">Rs.899</span>
+                                </div>
+                                <div class="extra-info">
+                                    <p>Available Sizes</p>
+                                    <div class="sizes">
+                                        <span>S</span>
+                                        <span>M</span>
+                                        <span>L</span>
+                                    </div>
+                                    <div class="buttons">
+                                        <button>Add to cart</button>
+                                        <button>Buy Now</button>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
                         <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                             <button>Add to cart</button>
+                            <div class="product-image">
+                                <img src="https://static.zara.net/assets/public/2590/78f5/b33b4568a78d/3cf34f6dd165/00706650736-p/00706650736-p.jpg?ts=1794914704430&w=1500" alt="womens1">
+                                <span class="discount">53% OFF</span>
+                            </div>
+                            <div class="product-info">
+                                <div class="product-title">
+                                    <h3>Pants</h3>
+                                    <span class="rating">4.3</span>
+                                </div>
+                                <div class="price">
+                                    <span class="old-price">Rs.1599</span>
+                                    <span class="new-price">Rs.899</span>
+                                </div>
+                                <div class="extra-info">
+                                    <p>Available Sizes</p>
+                                    <div class="sizes">
+                                        <span>S</span>
+                                        <span>M</span>
+                                        <span>L</span>
+                                    </div>
+                                    <div class="buttons">
+                                        <button>Add to cart</button>
+                                        <button>Buy Now</button>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
                         <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                             <button>Add to cart</button>
+                            <div class="product-image">
+                                <img src="https://static.zara.net/assets/public/f993/9389/b0374c7c8d03/1b0a781f776c/07446306250-p/07446306250-p.jpg?ts=1785762769425&w=1500" alt="womens1">
+                                <span class="discount">53% OFF</span>
+                            </div>
+                            <div class="product-info">
+                                <div class="product-title">
+                                    <h3>Pants</h3>
+                                    <span class="rating">4.3</span>
+                                </div>
+                                <div class="price">
+                                    <span class="old-price">Rs.1599</span>
+                                    <span class="new-price">Rs.899</span>
+                                </div>
+                                <div class="extra-info">
+                                    <p>Available Sizes</p>
+                                    <div class="sizes">
+                                        <span>S</span>
+                                        <span>M</span>
+                                        <span>L</span>
+                                    </div>
+                                    <div class="buttons">
+                                        <button>Add to cart</button>
+                                        <button>Buy Now</button>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
                         <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                             <button>Add to cart</button>
+                            <div class="product-image">
+                                <img src="https://static.zara.net/assets/public/9597/8908/eef649b7b0ae/96978c820c1d/04391342707-p/04391342707-p.jpg?ts=1787814832166&w=1500" alt="womens1">
+                                <span class="discount">53% OFF</span>
+                            </div>
+                            <div class="product-info">
+                                <div class="product-title">
+                                    <h3>Pants</h3>
+                                    <span class="rating">4.3</span>
+                                </div>
+                                <div class="price">
+                                    <span class="old-price">Rs.1599</span>
+                                    <span class="new-price">Rs.899</span>
+                                </div>
+                                <div class="extra-info">
+                                    <p>Available Sizes</p>
+                                    <div class="sizes">
+                                        <span>S</span>
+                                        <span>M</span>
+                                        <span>L</span>
+                                    </div>
+                                    <div class="buttons">
+                                        <button>Add to cart</button>
+                                        <button>Buy Now</button>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
 
                     </article>
                     <h3 id="sportswear">Sportswear</h3>
                     <article class="article">
                         <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating"> - 4.7</p>
-                            <button>Add to cart</button>
-                        </div>
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                             <button>Add to cart</button>
-                        </div>
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                            <button>Add to cart</button>
-                        </div>
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                             <button>Add to cart</button>
-                        </div>
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                             <button>Add to cart</button>
-                        </div>
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                             <button>Add to cart</button>
+                            <div class="product-image">
+                                <img src="https://images.asos-media.com/products/adidas-originals-sport-club-long-sleeve-polo-in-off-white-and-green/210445893-1-cream?$n_1280w$&wid=1125&fit=constrain" alt="womens1">
+                                <span class="discount">53% OFF</span>
+                            </div>
+                            <div class="product-info">
+                                <div class="product-title">
+                                    <h3>Sport-wear</h3>
+                                    <span class="rating">4.3</span>
+                                </div>
+                                <div class="price">
+                                    <span class="old-price">Rs.1599</span>
+                                    <span class="new-price">Rs.899</span>
+                                </div>
+                                <div class="extra-info">
+                                    <p>Available Sizes</p>
+                                    <div class="sizes">
+                                        <span>S</span>
+                                        <span>M</span>
+                                        <span>L</span>
+                                    </div>
+                                    <div class="buttons">
+                                        <button>Add to cart</button>
+                                        <button>Buy Now</button>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
 
+                        <div class="content-box">
+                            <div class="product-image">
+                                <img src="https://images.asos-media.com/products/adidas-training-t-shirt-with-back-print-in-grey/210684771-2?$n_1280w$&wid=1125&fit=constrain" alt="womens1">
+                                <span class="discount">53% OFF</span>
+                            </div>
+                            <div class="product-info">
+                                <div class="product-title">
+                                    <h3>Sport-wear</h3>
+                                    <span class="rating">4.3</span>
+                                </div>
+                                <div class="price">
+                                    <span class="old-price">Rs.1599</span>
+                                    <span class="new-price">Rs.899</span>
+                                </div>
+                                <div class="extra-info">
+                                    <p>Available Sizes</p>
+                                    <div class="sizes">
+                                        <span>S</span>
+                                        <span>M</span>
+                                        <span>L</span>
+                                    </div>
+                                    <div class="buttons">
+                                        <button>Add to cart</button>
+                                        <button>Buy Now</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="content-box">
+                            <div class="product-image">
+                                <img src="https://img1.theiconic.com.au/XKf-CUHGoHja9fZ529sxo3l-HS4=/634x811/filters:quality(95):fill(ffffff)/http%3A%2F%2Fstatic.theiconic.com.au%2Fp%2Fadidas-performance-8231-3972972-1.jpg" alt="womens1">
+                                <span class="discount">53% OFF</span>
+                            </div>
+                            <div class="product-info">
+                                <div class="product-title">
+                                    <h3>Sport-wear</h3>
+                                    <span class="rating">4.3</span>
+                                </div>
+                                <div class="price">
+                                    <span class="old-price">Rs.1599</span>
+                                    <span class="new-price">Rs.899</span>
+                                </div>
+                                <div class="extra-info">
+                                    <p>Available Sizes</p>
+                                    <div class="sizes">
+                                        <span>S</span>
+                                        <span>M</span>
+                                        <span>L</span>
+                                    </div>
+                                    <div class="buttons">
+                                        <button>Add to cart</button>
+                                        <button>Buy Now</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
                     </article>
 
                 </section>
-            <section>
-                <section class="Women_section">
-                    <h2>Women</h2>
-                    <h3 id="sarees">Sarees</h3>
-                    <article class="article">
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings- 4.7</p>
-                            <button>Add to cart</button>
-                        </div>
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                             <button>Add to cart</button>
-                        </div>
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                            <button>Add to cart</button>
-                        </div>
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                             <button>Add to cart</button>
-                        </div>
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                             <button>Add to cart</button>
-                        </div>
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                             <button>Add to cart</button>
-                        </div>
+                <section>
+                    <section class="Women_section" id='women'>
+                        <h2>Women</h2>
+                        <h3 id="sarees">Sarees</h3>
+                        <article class="article">
+                            <div class="content-box">
+                                <div class="product-image">
+                                    <img src="https://us.anitadongre.com/dw/image/v2/BGCX_PRD/on/demandware.static/-/Sites-masterCatalog_AD_India/default/dw372d074e/images/hires/F25/Women/F25T21_Black_11.jpg?sw=1400&sh=2100&sm=fit&strip=false" alt="womens1">
+                                    <span class="discount">53% OFF</span>
+                                </div>
+                                <div class="product-info">
+                                    <div class="product-title">
+                                        <h3>Sarees</h3>
+                                        <span class="rating">4.3</span>
+                                    </div>
+                                    <div class="price">
+                                        <span class="old-price">Rs.1599</span>
+                                        <span class="new-price">Rs.899</span>
+                                    </div>
+                                    <div class="extra-info">
+                                        <p>Available Sizes</p>
+                                        <div class="sizes">
+                                            <span>S</span>
+                                            <span>M</span>
+                                            <span>L</span>
+                                        </div>
+                                        <div class="buttons">
+                                            <button>Add to cart</button>
+                                            <button>Buy Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
 
-                    </article>
-                    <h3 id="tops">Tops</h3>
-                    <article class="article">
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                            <button>Add to cart</button>
-                        </div>
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                             <button>Add to cart</button>
-                        </div>
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                            <button>Add to cart</button>
-                        </div>
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                             <button>Add to cart</button>
-                        </div>
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                             <button>Add to cart</button>
-                        </div>
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                             <button>Add to cart</button>
-                        </div>
+                            <div class="content-box">
+                                <div class="product-image">
+                                    <img src="https://us.anitadongre.com/dw/image/v2/BGCX_PRD/on/demandware.static/-/Sites-masterCatalog_AD_India/default/dw258fd089/images/hires/FW21/ad_f21p68_black_2_1.jpg?sw=1400&sh=2100&sm=fit&strip=false" alt="womens1">
+                                    <span class="discount">53% OFF</span>
+                                </div>
+                                <div class="product-info">
+                                    <div class="product-title">
+                                        <h3>Sarees</h3>
+                                        <span class="rating">4.3</span>
+                                    </div>
+                                    <div class="price">
+                                        <span class="old-price">Rs.1599</span>
+                                        <span class="new-price">Rs.899</span>
+                                    </div>
+                                    <div class="extra-info">
+                                        <p>Available Sizes</p>
+                                        <div class="sizes">
+                                            <span>S</span>
+                                            <span>M</span>
+                                            <span>L</span>
+                                        </div>
+                                        <div class="buttons">
+                                            <button>Add to cart</button>
+                                            <button>Buy Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="content-box">
+                                <div class="product-image">
+                                    <img src="https://us.anitadongre.com/dw/image/v2/BGCX_PRD/on/demandware.static/-/Sites-masterCatalog_AD_India/default/dw31a198c7/images/hires/F25/Women/BSR165_Gold_1.jpg?sw=1400&sh=2100&sm=fit&strip=false" alt="womens1">
+                                    <span class="discount">53% OFF</span>
+                                </div>
+                                <div class="product-info">
+                                    <div class="product-title">
+                                        <h3>Sarees</h3>
+                                        <span class="rating">4.3</span>
+                                    </div>
+                                    <div class="price">
+                                        <span class="old-price">Rs.1599</span>
+                                        <span class="new-price">Rs.899</span>
+                                    </div>
+                                    <div class="extra-info">
+                                        <p>Available Sizes</p>
+                                        <div class="sizes">
+                                            <span>S</span>
+                                            <span>M</span>
+                                            <span>L</span>
+                                        </div>
+                                        <div class="buttons">
+                                            <button>Add to cart</button>
+                                            <button>Buy Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="content-box">
+                                <div class="product-image">
+                                    <img src="https://us.anitadongre.com/dw/image/v2/BGCX_PRD/on/demandware.static/-/Sites-masterCatalog_AD_India/default/dw11a95677/images/hires/FW26/F26R34_Blush_1.jpg?sw=1400&sh=2100&sm=fit&strip=false" alt="womens1">
+                                    <span class="discount">53% OFF</span>
+                                </div>
+                                <div class="product-info">
+                                    <div class="product-title">
+                                        <h3>Sarees</h3>
+                                        <span class="rating">4.3</span>
+                                    </div>
+                                    <div class="price">
+                                        <span class="old-price">Rs.1599</span>
+                                        <span class="new-price">Rs.899</span>
+                                    </div>
+                                    <div class="extra-info">
+                                        <p>Available Sizes</p>
+                                        <div class="sizes">
+                                            <span>S</span>
+                                            <span>M</span>
+                                            <span>L</span>
+                                        </div>
+                                        <div class="buttons">
+                                            <button>Add to cart</button>
+                                            <button>Buy Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="content-box">
+                                <div class="product-image">
+                                    <img src="https://us.anitadongre.com/dw/image/v2/BGCX_PRD/on/demandware.static/-/Sites-masterCatalog_AD_India/default/dwc67e5418/images/hires/F25/Women/S26RD6_Aqua_1.jpg?sw=1400&sh=2100&sm=fit&strip=false" alt="womens1">
+                                    <span class="discount">53% OFF</span>
+                                </div>
+                                <div class="product-info">
+                                    <div class="product-title">
+                                        <h3>Sarees</h3>
+                                        <span class="rating">4.3</span>
+                                    </div>
+                                    <div class="price">
+                                        <span class="old-price">Rs.1599</span>
+                                        <span class="new-price">Rs.899</span>
+                                    </div>
+                                    <div class="extra-info">
+                                        <p>Available Sizes</p>
+                                        <div class="sizes">
+                                            <span>S</span>
+                                            <span>M</span>
+                                            <span>L</span>
+                                        </div>
+                                        <div class="buttons">
+                                            <button>Add to cart</button>
+                                            <button>Buy Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="content-box">
+                                <div class="product-image">
+                                    <img src="https://us.anitadongre.com/dw/image/v2/BGCX_PRD/on/demandware.static/-/Sites-masterCatalog_AD_India/default/dwec0e0e06/images/hires/S25/Women/S25PP3_GREN_1.jpg?sw=1400&sh=2100&sm=fit&strip=false" alt="womens1">
+                                    <span class="discount">53% OFF</span>
+                                </div>
+                                <div class="product-info">
+                                    <div class="product-title">
+                                        <h3>Sarees</h3>
+                                        <span class="rating">4.3</span>
+                                    </div>
+                                    <div class="price">
+                                        <span class="old-price">Rs.1599</span>
+                                        <span class="new-price">Rs.899</span>
+                                    </div>
+                                    <div class="extra-info">
+                                        <p>Available Sizes</p>
+                                        <div class="sizes">
+                                            <span>S</span>
+                                            <span>M</span>
+                                            <span>L</span>
+                                        </div>
+                                        <div class="buttons">
+                                            <button>Add to cart</button>
+                                            <button>Buy Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
 
-                    </article>
-                    <h3 id="dresses">Dresses</h3>
-                    <article class="article">
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                            <button>Add to cart</button>
-                        </div>
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                             <button>Add to cart</button>
-                        </div>
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                            <button>Add to cart</button>
-                        </div>
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                             <button>Add to cart</button>
-                        </div>
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                             <button>Add to cart</button>
-                        </div>
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                             <button>Add to cart</button>
-                        </div>
+                        </article>
+                        <h3 id="tops">Tops</h3>
+                        <article class="article">
+                            <div class="content-box">
+                                <div class="product-image">
+                                    <img src="https://www.dkny.com/cdn/shop/files/DKNYDJ16825_32_DJ6W2200_JWW_F.jpg?v=1790365685&width=1200" alt="womens1">
+                                    <span class="discount">53% OFF</span>
+                                </div>
+                                <div class="product-info">
+                                    <div class="product-title">
+                                        <h3>Tops</h3>
+                                        <span class="rating">4.3</span>
+                                    </div>
+                                    <div class="price">
+                                        <span class="old-price">Rs.1599</span>
+                                        <span class="new-price">Rs.899</span>
+                                    </div>
+                                    <div class="extra-info">
+                                        <p>Available Sizes</p>
+                                        <div class="sizes">
+                                            <span>S</span>
+                                            <span>M</span>
+                                            <span>L</span>
+                                        </div>
+                                        <div class="buttons">
+                                            <button>Add to cart</button>
+                                            <button>Buy Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
 
-                    </article>
+                            <div class="content-box">
+                                <div class="product-image">
+                                    <img src="https://www.dkny.com/cdn/shop/files/DKNYDJ11526_26_DJ6W2316_ESP_F.jpg?v=1785440074&width=1200" alt="womens1">
+                                    <span class="discount">53% OFF</span>
+                                </div>
+                                <div class="product-info">
+                                    <div class="product-title">
+                                        <h3>Tops</h3>
+                                        <span class="rating">4.3</span>
+                                    </div>
+                                    <div class="price">
+                                        <span class="old-price">Rs.1599</span>
+                                        <span class="new-price">Rs.899</span>
+                                    </div>
+                                    <div class="extra-info">
+                                        <p>Available Sizes</p>
+                                        <div class="sizes">
+                                            <span>S</span>
+                                            <span>M</span>
+                                            <span>L</span>
+                                        </div>
+                                        <div class="buttons">
+                                            <button>Add to cart</button>
+                                            <button>Buy Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="content-box">
+                                <div class="product-image">
+                                    <img src="https://www.dkny.com/cdn/shop/files/DKNYDJ16126_56_DJ6W2342_DAN_T.jpg?v=1790958927&width=1200" alt="womens1">
+                                    <span class="discount">53% OFF</span>
+                                </div>
+                                <div class="product-info">
+                                    <div class="product-title">
+                                        <h3>Tops</h3>
+                                        <span class="rating">4.3</span>
+                                    </div>
+                                    <div class="price">
+                                        <span class="old-price">Rs.1599</span>
+                                        <span class="new-price">Rs.899</span>
+                                    </div>
+                                    <div class="extra-info">
+                                        <p>Available Sizes</p>
+                                        <div class="sizes">
+                                            <span>S</span>
+                                            <span>M</span>
+                                            <span>L</span>
+                                        </div>
+                                        <div class="buttons">
+                                            <button>Add to cart</button>
+                                            <button>Buy Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="content-box">
+                                <div class="product-image">
+                                    <img src="https://www.dkny.com/cdn/shop/files/DKNYDW18326_20_P6JSAK12_PFQ_F.jpg?v=1791393244&width=1200" alt="womens1">
+                                    <span class="discount">53% OFF</span>
+                                </div>
+                                <div class="product-info">
+                                    <div class="product-title">
+                                        <h3>Tops</h3>
+                                        <span class="rating">4.3</span>
+                                    </div>
+                                    <div class="price">
+                                        <span class="old-price">Rs.1599</span>
+                                        <span class="new-price">Rs.899</span>
+                                    </div>
+                                    <div class="extra-info">
+                                        <p>Available Sizes</p>
+                                        <div class="sizes">
+                                            <span>S</span>
+                                            <span>M</span>
+                                            <span>L</span>
+                                        </div>
+                                        <div class="buttons">
+                                            <button>Add to cart</button>
+                                            <button>Buy Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="content-box">
+                                <div class="product-image">
+                                    <img src="https://www.dkny.com/cdn/shop/files/DKNYDJ06326_45_DJ4W2029_F5E_F.jpg?v=1778777442&width=1200" alt="womens1">
+                                    <span class="discount">53% OFF</span>
+                                </div>
+                                <div class="product-info">
+                                    <div class="product-title">
+                                        <h3>Tops</h3>
+                                        <span class="rating">4.3</span>
+                                    </div>
+                                    <div class="price">
+                                        <span class="old-price">Rs.1599</span>
+                                        <span class="new-price">Rs.899</span>
+                                    </div>
+                                    <div class="extra-info">
+                                        <p>Available Sizes</p>
+                                        <div class="sizes">
+                                            <span>S</span>
+                                            <span>M</span>
+                                            <span>L</span>
+                                        </div>
+                                        <div class="buttons">
+                                            <button>Add to cart</button>
+                                            <button>Buy Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="content-box">
+                                <div class="product-image">
+                                    <img src="https://www.tedbaker.com/cdn/shop/files/2055023_BURGUNDY_AI_GEN_1.jpg?v=1793878881&width=1680" alt="womens1">
+                                    <span class="discount">53% OFF</span>
+                                </div>
+                                <div class="product-info">
+                                    <div class="product-title">
+                                        <h3>Tops</h3>
+                                        <span class="rating">4.3</span>
+                                    </div>
+                                    <div class="price">
+                                        <span class="old-price">Rs.1599</span>
+                                        <span class="new-price">Rs.899</span>
+                                    </div>
+                                    <div class="extra-info">
+                                        <p>Available Sizes</p>
+                                        <div class="sizes">
+                                            <span>S</span>
+                                            <span>M</span>
+                                            <span>L</span>
+                                        </div>
+                                        <div class="buttons">
+                                            <button>Add to cart</button>
+                                            <button>Buy Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
 
+                        </article>
+                        <h3 id="dresses">Dresses</h3>
+                        <article class="article">
+                            <div class="content-box">
+                                <div class="product-image">
+                                    <img src="https://www.dkny.com/cdn/shop/files/DKNYDW23425_40a_P6AUAB70_BLK_RETAIL_72a92c97-933b-4cb1-9cce-b17d6e5e293a.jpg?v=1792072795&width=1200" alt="womens1">
+                                    <span class="discount">53% OFF</span>
+                                </div>
+                                <div class="product-info">
+                                    <div class="product-title">
+                                        <h3>Dress</h3>
+                                        <span class="rating">4.3</span>
+                                    </div>
+                                    <div class="price">
+                                        <span class="old-price">Rs.1599</span>
+                                        <span class="new-price">Rs.899</span>
+                                    </div>
+                                    <div class="extra-info">
+                                        <p>Available Sizes</p>
+                                        <div class="sizes">
+                                            <span>S</span>
+                                            <span>M</span>
+                                            <span>L</span>
+                                        </div>
+                                        <div class="buttons">
+                                            <button>Add to cart</button>
+                                            <button>Buy Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="content-box">
+                                <div class="product-image">
+                                    <img src="https://www.dkny.com/cdn/shop/files/DKNYDJ03826_2_DJ6D9206_F35_F_79d44895-a482-46fe-9345-8035fd070308.jpg?v=1779370071&width=1200" alt="womens1">
+                                    <span class="discount">53% OFF</span>
+                                </div>
+                                <div class="product-info">
+                                    <div class="product-title">
+                                        <h3>Dress</h3>
+                                        <span class="rating">4.3</span>
+                                    </div>
+                                    <div class="price">
+                                        <span class="old-price">Rs.1599</span>
+                                        <span class="new-price">Rs.899</span>
+                                    </div>
+                                    <div class="extra-info">
+                                        <p>Available Sizes</p>
+                                        <div class="sizes">
+                                            <span>S</span>
+                                            <span>M</span>
+                                            <span>L</span>
+                                        </div>
+                                        <div class="buttons">
+                                            <button>Add to cart</button>
+                                            <button>Buy Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="content-box">
+                                <div class="product-image">
+                                    <img src="https://www.tedbaker.com/cdn/shop/files/2055952_BLACK_1_AI_GEN.jpg?v=1793033615&width=1680" alt="womens1">
+                                    <span class="discount">53% OFF</span>
+                                </div>
+                                <div class="product-info">
+                                    <div class="product-title">
+                                        <h3>Dress</h3>
+                                        <span class="rating">4.3</span>
+                                    </div>
+                                    <div class="price">
+                                        <span class="old-price">Rs.1599</span>
+                                        <span class="new-price">Rs.899</span>
+                                    </div>
+                                    <div class="extra-info">
+                                        <p>Available Sizes</p>
+                                        <div class="sizes">
+                                            <span>S</span>
+                                            <span>M</span>
+                                            <span>L</span>
+                                        </div>
+                                        <div class="buttons">
+                                            <button>Add to cart</button>
+                                            <button>Buy Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="content-box">
+                                <div class="product-image">
+                                    <img src="https://www.tedbaker.com/cdn/shop/files/CASSIE-ECRU.jpg?v=1779360068&width=1680" alt="womens1">
+                                    <span class="discount">53% OFF</span>
+                                </div>
+                                <div class="product-info">
+                                    <div class="product-title">
+                                        <h3>Dress</h3>
+                                        <span class="rating">4.3</span>
+                                    </div>
+                                    <div class="price">
+                                        <span class="old-price">Rs.1599</span>
+                                        <span class="new-price">Rs.899</span>
+                                    </div>
+                                    <div class="extra-info">
+                                        <p>Available Sizes</p>
+                                        <div class="sizes">
+                                            <span>S</span>
+                                            <span>M</span>
+                                            <span>L</span>
+                                        </div>
+                                        <div class="buttons">
+                                            <button>Add to cart</button>
+                                            <button>Buy Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="content-box">
+                                <div class="product-image">
+                                    <img src="https://www.tedbaker.com/cdn/shop/files/2026914_RICHBLACK_2.jpg?v=1773272100&width=1680" alt="womens1">
+                                    <span class="discount">53% OFF</span>
+                                </div>
+                                <div class="product-info">
+                                    <div class="product-title">
+                                        <h3>Dress</h3>
+                                        <span class="rating">4.3</span>
+                                    </div>
+                                    <div class="price">
+                                        <span class="old-price">Rs.1599</span>
+                                        <span class="new-price">Rs.899</span>
+                                    </div>
+                                    <div class="extra-info">
+                                        <p>Available Sizes</p>
+                                        <div class="sizes">
+                                            <span>S</span>
+                                            <span>M</span>
+                                            <span>L</span>
+                                        </div>
+                                        <div class="buttons">
+                                            <button>Add to cart</button>
+                                            <button>Buy Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="content-box">
+                                <div class="product-image">
+                                    <img src="https://dtcralphlauren.scene7.com/is/image/PoloGSI/s7-AI211B17443004_alternate10?$rl_4x5_pdp$" alt="womens1">
+                                    <span class="discount">53% OFF</span>
+                                </div>
+                                <div class="product-info">
+                                    <div class="product-title">
+                                        <h3>Dress</h3>
+                                        <span class="rating">4.3</span>
+                                    </div>
+                                    <div class="price">
+                                        <span class="old-price">Rs.1599</span>
+                                        <span class="new-price">Rs.899</span>
+                                    </div>
+                                    <div class="extra-info">
+                                        <p>Available Sizes</p>
+                                        <div class="sizes">
+                                            <span>S</span>
+                                            <span>M</span>
+                                            <span>L</span>
+                                        </div>
+                                        <div class="buttons">
+                                            <button>Add to cart</button>
+                                            <button>Buy Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </article>
+
+                    </section>
                 </section>
-            </section>
-            <section>
-                <section class="Kids_section">
-                    <h2>Kids</h2>
-                    <h3 id="boys">Boys</h3>
-                    <article class="article">
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                            <button>Add to cart</button>
-                        </div>
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                             <button>Add to cart</button>
-                        </div>
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                            <button>Add to cart</button>
-                        </div>
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                             <button>Add to cart</button>
-                        </div>
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                             <button>Add to cart</button>
-                        </div>
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                             <button>Add to cart</button>
-                        </div>
+                <section>
+                    <section class="Kids_section" id='kids'>
+                        <h2>Kids</h2>
+                        <h3 id="boys">Boys</h3>
+                        <article class="article">
+                            <div class="content-box">
+                                <div class="product-image">
+                                    <img src="https://image.hm.com/assets/hm/53/f0/53f08fecf82d06cf5c753ed44996da08c1b6bff7.jpg?imwidth=564" alt="womens1">
+                                    <span class="discount">53% OFF</span>
+                                </div>
+                                <div class="product-info">
+                                    <div class="product-title">
+                                        <h3>Shirt</h3>
+                                        <span class="rating">4.3</span>
+                                    </div>
+                                    <div class="price">
+                                        <span class="old-price">Rs.1599</span>
+                                        <span class="new-price">Rs.899</span>
+                                    </div>
+                                    <div class="extra-info">
+                                        <p>Available Sizes</p>
+                                        <div class="sizes">
+                                            <span>S</span>
+                                            <span>M</span>
+                                            <span>L</span>
+                                        </div>
+                                        <div class="buttons">
+                                            <button>Add to cart</button>
+                                            <button>Buy Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
 
-                    </article>
-                    <h3 id="girls">Girls</h3>
-                    <article class="article">
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                            <button>Add to cart</button>
-                        </div>
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                             <button>Add to cart</button>
-                        </div>
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                            <button>Add to cart</button>
-                        </div>
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                             <button>Add to cart</button>
-                        </div>
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                             <button>Add to cart</button>
-                        </div>
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                             <button>Add to cart</button>
-                        </div>
+                            <div class="content-box">
+                                <div class="product-image">
+                                    <img src="https://image.hm.com/assets/hm/fd/e0/fde02aa898d1d7f95553b2ba2fc14cab940affa5.jpg?imwidth=564" alt="womens1">
+                                    <span class="discount">53% OFF</span>
+                                </div>
+                                <div class="product-info">
+                                    <div class="product-title">
+                                        <h3>Shirt</h3>
+                                        <span class="rating">4.3</span>
+                                    </div>
+                                    <div class="price">
+                                        <span class="old-price">Rs.1599</span>
+                                        <span class="new-price">Rs.899</span>
+                                    </div>
+                                    <div class="extra-info">
+                                        <p>Available Sizes</p>
+                                        <div class="sizes">
+                                            <span>S</span>
+                                            <span>M</span>
+                                            <span>L</span>
+                                        </div>
+                                        <div class="buttons">
+                                            <button>Add to cart</button>
+                                            <button>Buy Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="content-box">
+                                <div class="product-image">
+                                    <img src="https://image.hm.com/assets/hm/be/1c/be1c18b9cd2797da1ef631a49b2fc028514011e9.jpg?imwidth=564" alt="womens1">
+                                    <span class="discount">53% OFF</span>
+                                </div>
+                                <div class="product-info">
+                                    <div class="product-title">
+                                        <h3>Shirt</h3>
+                                        <span class="rating">4.3</span>
+                                    </div>
+                                    <div class="price">
+                                        <span class="old-price">Rs.1599</span>
+                                        <span class="new-price">Rs.899</span>
+                                    </div>
+                                    <div class="extra-info">
+                                        <p>Available Sizes</p>
+                                        <div class="sizes">
+                                            <span>S</span>
+                                            <span>M</span>
+                                            <span>L</span>
+                                        </div>
+                                        <div class="buttons">
+                                            <button>Add to cart</button>
+                                            <button>Buy Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+                        <h3 id="girls">Girls</h3>
+                        <article class="article">
+                            <div class="content-box">
+                                <div class="product-image">
+                                    <img src="https://static.zara.net/assets/public/4be2/2747/e31d46bc9f92/bf36d4734adf/01168139712-e1/01168139712-e1.jpg?ts=1795514066624&w=1126" alt="womens1">
+                                    <span class="discount">53% OFF</span>
+                                </div>
+                                <div class="product-info">
+                                    <div class="product-title">
+                                        <h3>Dress</h3>
+                                        <span class="rating">4.3</span>
+                                    </div>
+                                    <div class="price">
+                                        <span class="old-price">Rs.1599</span>
+                                        <span class="new-price">Rs.899</span>
+                                    </div>
+                                    <div class="extra-info">
+                                        <p>Available Sizes</p>
+                                        <div class="sizes">
+                                            <span>S</span>
+                                            <span>M</span>
+                                            <span>L</span>
+                                        </div>
+                                        <div class="buttons">
+                                            <button>Add to cart</button>
+                                            <button>Buy Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
 
-                    </article>
-                   
+                            <div class="content-box">
+                                <div class="product-image">
+                                    <img src="https://static.zara.net/assets/public/911b/bd85/0d4d48558b78/ed5eb8cf4eed/04786724406-e1/04786724406-e1.jpg?ts=1786376354306&w=1500" alt="womens1">
+                                    <span class="discount">53% OFF</span>
+                                </div>
+                                <div class="product-info">
+                                    <div class="product-title">
+                                        <h3>Dress</h3>
+                                        <span class="rating">4.3</span>
+                                    </div>
+                                    <div class="price">
+                                        <span class="old-price">Rs.1599</span>
+                                        <span class="new-price">Rs.899</span>
+                                    </div>
+                                    <div class="extra-info">
+                                        <p>Available Sizes</p>
+                                        <div class="sizes">
+                                            <span>S</span>
+                                            <span>M</span>
+                                            <span>L</span>
+                                        </div>
+                                        <div class="buttons">
+                                            <button>Add to cart</button>
+                                            <button>Buy Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="content-box">
+                                <div class="product-image">
+                                    <img src="https://static.zara.net/assets/public/b080/efcb/b21443f0bca9/41abb00301e2/08741700406-e1/08741700406-e1.jpg?ts=1785750938264&w=1500" alt="womens1">
+                                    <span class="discount">53% OFF</span>
+                                </div>
+                                <div class="product-info">
+                                    <div class="product-title">
+                                        <h3>Dress</h3>
+                                        <span class="rating">4.3</span>
+                                    </div>
+                                    <div class="price">
+                                        <span class="old-price">Rs.1599</span>
+                                        <span class="new-price">Rs.899</span>
+                                    </div>
+                                    <div class="extra-info">
+                                        <p>Available Sizes</p>
+                                        <div class="sizes">
+                                            <span>S</span>
+                                            <span>M</span>
+                                            <span>L</span>
+                                        </div>
+                                        <div class="buttons">
+                                            <button>Add to cart</button>
+                                            <button>Buy Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
 
+
+                    </section>
                 </section>
-            </section>
-            <section>
-                <section class="Ac_section">
-                    <h2>Accessories</h2>
-                    <h3 id="bags">Bags</h3>
-                    <article class="article">
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                            <button>Add to cart</button>
-                        </div>
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                             <button>Add to cart</button>
-                        </div>
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                            <button>Add to cart</button>
-                        </div>
-                        
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                             <button>Add to cart</button>
-                        </div>
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                             <button>Add to cart</button>
-                        </div>
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                             <button>Add to cart</button>
-                        </div>
+                <section>
+                    <section class="Accessories_section" id='accessories'>
+                        <h2>Accessories</h2>
+                        <h3 id="bags">Bags</h3>
+                        <article class="article">
+                            <div class="content-box">
+                                <div class="product-image">
+                                    <img src="https://cdn-images.farfetch-contents.com/36/10/26/64/36102664_68575867_1000.jpg?ov=lightgrey" alt="womens1">
+                                    <span class="discount">53% OFF</span>
+                                </div>
+                                <div class="product-info">
+                                    <div class="product-title">
+                                        <h3>Bag</h3>
+                                        <span class="rating">4.3</span>
+                                    </div>
+                                    <div class="price">
+                                        <span class="old-price">Rs.1599</span>
+                                        <span class="new-price">Rs.899</span>
+                                    </div>
+                                    <div class="extra-info">
+                                       
+                                        <div class="buttons">
+                                            <button>Add to cart</button>
+                                            <button>Buy Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
 
-                    </article>
-                    <h3 id="jewellery">Jewelry</h3>
-                    <article class="article">
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                            <button>Add to cart</button>
-                        </div>
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                            <button>Add to cart</button>
-                        </div>
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                             <button>Add to cart</button>
-                        </div>
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                             <button>Add to cart</button>
-                        </div>
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                             <button>Add to cart</button>
-                        </div>
+                            <div class="content-box">
+                                <div class="product-image">
+                                    <img src="https://cdn-images.farfetch-contents.com/33/40/97/38/33409738_65742839_1000.jpg?ov=lightgrey" alt="womens1">
+                                    <span class="discount">53% OFF</span>
+                                </div>
+                                <div class="product-info">
+                                    <div class="product-title">
+                                        <h3>Bag</h3>
+                                        <span class="rating">4.3</span>
+                                    </div>
+                                    <div class="price">
+                                        <span class="old-price">Rs.1599</span>
+                                        <span class="new-price">Rs.899</span>
+                                    </div>
+                                    <div class="extra-info">
+                                        
+                                        <div class="buttons">
+                                            <button>Add to cart</button>
+                                            <button>Buy Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="content-box">
+                                <div class="product-image">
+                                    <img src="https://cdn-images.farfetch-contents.com/37/28/55/94/37285594_69952681_1000.jpg?ov=lightgrey" alt="womens1">
+                                    <span class="discount">53% OFF</span>
+                                </div>
+                                <div class="product-info">
+                                    <div class="product-title">
+                                        <h3>Bag</h3>
+                                        <span class="rating">4.3</span>
+                                    </div>
+                                    <div class="price">
+                                        <span class="old-price">Rs.1599</span>
+                                        <span class="new-price">Rs.899</span>
+                                    </div>
+                                    <div class="extra-info">
+                                       
+                                        <div class="buttons">
+                                            <button>Add to cart</button>
+                                            <button>Buy Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+                        <h3 id="jewellery">Jewelry</h3>
+                        <article class="article">
+                            <div class="content-box">
+                                <div class="product-image">
+                                    <img src="https://cdn-images.farfetch-contents.com/23/96/03/15/23960315_54010804_1000.jpg?ov=lightgrey" alt="womens1">
+                                    <span class="discount">53% OFF</span>
+                                </div>
+                                <div class="product-info">
+                                    <div class="product-title">
+                                        <h3>Jewellry</h3>
+                                        <span class="rating">4.3</span>
+                                    </div>
+                                    <div class="price">
+                                        <span class="old-price">Rs.1599</span>
+                                        <span class="new-price">Rs.899</span>
+                                    </div>
+                                    <div class="extra-info">
+                                        
+                                        <div class="buttons">
+                                            <button>Add to cart</button>
+                                            <button>Buy Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
 
-                    </article>
-                    <h3 id="watches">Watches</h3>
-                    <article class="article">
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                            <button>Add to cart</button>
-                        </div>
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                             <button>Add to cart</button>
-                        </div>
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                            <button>Add to cart</button>
-                        </div>
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                             <button>Add to cart</button>
-                        </div>
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                             <button>Add to cart</button>
-                        </div>
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                             <button>Add to cart</button>
-                        </div>
+                            <div class="content-box">
+                                <div class="product-image">
+                                    <img src="https://cdn-images.farfetch-contents.com/26/42/31/05/26423105_56270371_1000.jpg?ov=lightgrey" alt="womens1">
+                                    <span class="discount">53% OFF</span>
+                                </div>
+                                <div class="product-info">
+                                    <div class="product-title">
+                                        <h3>Jewellry</h3>
+                                        <span class="rating">4.3</span>
+                                    </div>
+                                    <div class="price">
+                                        <span class="old-price">Rs.1599</span>
+                                        <span class="new-price">Rs.899</span>
+                                    </div>
+                                    <div class="extra-info">
+                                        
+                                        <div class="buttons">
+                                            <button>Add to cart</button>
+                                            <button>Buy Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="content-box">
+                                <div class="product-image">
+                                    <img src="https://cdn-images.farfetch-contents.com/36/58/65/37/36586537_68876451_1000.jpg?ov=lightgrey" alt="womens1">
+                                    <span class="discount">53% OFF</span>
+                                </div>
+                                <div class="product-info">
+                                    <div class="product-title">
+                                        <h3>Jewellry</h3>
+                                        <span class="rating">4.3</span>
+                                    </div>
+                                    <div class="price">
+                                        <span class="old-price">Rs.1599</span>
+                                        <span class="new-price">Rs.899</span>
+                                    </div>
+                                    <div class="extra-info">
+                                        
+                                        <div class="buttons">
+                                            <button>Add to cart</button>
+                                            <button>Buy Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+                        <h3 id="watches">Watches</h3>
+                        <article class="article">
+                            <div class="content-box">
+                                <div class="product-image">
+                                    <img src="https://cdn-images.farfetch-contents.com/31/96/32/09/31963209_67746569_1000.jpg?ov=lightgrey" alt="womens1">
+                                    <span class="discount">53% OFF</span>
+                                </div>
+                                <div class="product-info">
+                                    <div class="product-title">
+                                        <h3>Watch</h3>
+                                        <span class="rating">4.3</span>
+                                    </div>
+                                    <div class="price">
+                                        <span class="old-price">Rs.1599</span>
+                                        <span class="new-price">Rs.899</span>
+                                    </div>
+                                    <div class="extra-info">
+                                       
+                                        <div class="buttons">
+                                            <button>Add to cart</button>
+                                            <button>Buy Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
 
-                    </article>
-                    <h3 id="shoes">Shoes</h3>
-                    <article class="article">
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                            <button>Add to cart</button>
-                        </div>
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                             <button>Add to cart</button>
-                        </div>
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                            <button>Add to cart</button>
-                        </div>
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                             <button>Add to cart</button>
-                        </div>
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                             <button>Add to cart</button>
-                        </div>
-                        <div class="content-box">
-                            <img src="https://res.cloudinary.com/re8krnnq/image/upload/f_auto,q_auto/samples/ecommerce/leather-bag-gray.jpg" alt="womens1" class="sec_images">
-                            <h3>Cotton Pants</h3>
-                            <p class="price">Rs.299.9</p>
-                            <p>Available Sizes: S, M, L</p>
-                            <p class="rating">Ratings - 4.7</p>
-                             <button>Add to cart</button>
-                        </div>
+                            <div class="content-box">
+                                <div class="product-image">
+                                    <img src="https://cdn-images.farfetch-contents.com/14/23/38/71/14233871_67751414_1000.jpg?ov=lightgrey" alt="womens1">
+                                    <span class="discount">53% OFF</span>
+                                </div>
+                                <div class="product-info">
+                                    <div class="product-title">
+                                        <h3>Watch</h3>
+                                        <span class="rating">4.3</span>
+                                    </div>
+                                    <div class="price">
+                                        <span class="old-price">Rs.1599</span>
+                                        <span class="new-price">Rs.899</span>
+                                    </div>
+                                    <div class="extra-info">
+                                        
+                                        <div class="buttons">
+                                            <button>Add to cart</button>
+                                            <button>Buy Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="content-box">
+                                <div class="product-image">
+                                    <img src="https://cdn-images.farfetch-contents.com/38/14/62/76/38146276_71979464_1000.jpg?ov=lightgrey" alt="womens1">
+                                    <span class="discount">53% OFF</span>
+                                </div>
+                                <div class="product-info">
+                                    <div class="product-title">
+                                        <h3>Watch</h3>
+                                        <span class="rating">4.3</span>
+                                    </div>
+                                    <div class="price">
+                                        <span class="old-price">Rs.1599</span>
+                                        <span class="new-price">Rs.899</span>
+                                    </div>
+                                    <div class="extra-info">
+                                       
+                                        <div class="buttons">
+                                            <button>Add to cart</button>
+                                            <button>Buy Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+                        <h3 id="shoes">Shoes</h3>
+                        <article class="article">
+                            <div class="content-box">
+                                <div class="product-image">
+                                    <img src="https://img.ssensemedia.com/images/f_auto,c_limit,w_1600/262188M228000_1/mm6-maison-margiela-black-polished-leather-ankle-boots.jpg" alt="womens1">
+                                    <span class="discount">53% OFF</span>
+                                </div>
+                                <div class="product-info">
+                                    <div class="product-title">
+                                        <h3>Shoes</h3>
+                                        <span class="rating">4.3</span>
+                                    </div>
+                                    <div class="price">
+                                        <span class="old-price">Rs.1599</span>
+                                        <span class="new-price">Rs.899</span>
+                                    </div>
+                                    <div class="extra-info">
+                                       
+                                        <div class="buttons">
+                                            <button>Add to cart</button>
+                                            <button>Buy Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
 
-                    </article>
-                </section>
+                            <div class="content-box">
+                                <div class="product-image">
+                                    <img src="https://img.ssensemedia.com/images/f_auto,c_limit,w_1600/262168M237014_1/maison-margiela-brown-replica-sneakers.jpg" alt="womens1">
+                                    <span class="discount">53% OFF</span>
+                                </div>
+                                <div class="product-info">
+                                    <div class="product-title">
+                                        <h3>Shoes</h3>
+                                        <span class="rating">4.3</span>
+                                    </div>
+                                    <div class="price">
+                                        <span class="old-price">Rs.1599</span>
+                                        <span class="new-price">Rs.899</span>
+                                    </div>
+                                    <div class="extra-info">
+                                        
+                                        <div class="buttons">
+                                            <button>Add to cart</button>
+                                            <button>Buy Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="content-box">
+                                <div class="product-image">
+                                    <img src="https://img.ssensemedia.com/image/upload/b_white,c_lpad,g_south,ar_2:3/f_auto,c_limit,w_480,q_85/262396M225017_1.jpg" alt="womens1">
+                                    <span class="discount">53% OFF</span>
+                                </div>
+                                <div class="product-info">
+                                    <div class="product-title">
+                                        <h3>Shoes</h3>
+                                        <span class="rating">4.3</span>
+                                    </div>
+                                    <div class="price">
+                                        <span class="old-price">Rs.1599</span>
+                                        <span class="new-price">Rs.899</span>
+                                    </div>
+                                    <div class="extra-info">
+                                        
+                                        <div class="buttons">
+                                            <button>Add to cart</button>
+                                            <button>Buy Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+                    </section>
             </div>
 
         </main>
 
     </div>
 
-    #Dhanush
+    <!--  #Dhanush -->
 
     <div>
+        <footer class="footer">
 
+            <div class="footer-top">
+
+                <h2 class="footer-brand">Vayora</h2>
+
+                <p class="footer-quote">Wear your story.</p>
+
+            </div>
+
+
+            <div class="footer-columns">
+
+                <nav class="footer-col">
+
+                    <h3>Help &amp; Info</h3>
+
+                    <ul>
+                        <li><a href="#">Help</a></li>
+                        <li><a href="#">Track order</a></li>
+                        <li><a href="#">Delivery &amp; returns</a></li>
+                        <li><a href="#">Sitemap</a></li>
+                    </ul>
+
+                </nav>
+
+
+                <nav class="footer-col">
+
+                    <h3>About Vayora</h3>
+
+                    <ul>
+                        <li><a href="#">About us</a></li>
+                        <li><a href="#">Our story</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+
+                </nav>
+
+
+                <nav class="footer-col">
+
+                    <h3>Customer Service</h3>
+
+                    <ul>
+                        <li><a href="#">Contact us</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Return policy</a></li>
+                    </ul>
+
+                </nav>
+
+
+                <nav class="footer-col">
+
+                    <h3>Follow us</h3>
+
+                    <ul>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Facebook</a></li>
+                        <li><a href="#">Twitter</a></li>
+                    </ul>
+
+                </nav>
+
+            </div>
+
+
+            <p class="footer-copy">© 2026 Vayora</p>
+
+        </footer>
     </div>
 
 </body>
 
 </html>
-
-
-
-
-
-
